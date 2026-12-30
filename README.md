@@ -12,8 +12,8 @@ GOWORK=off go build -o dfmpd-metadata-file ./cmd/dfmpd-metadata-file
 GOWORK=off go test -race ./...
 ```
 
-The local development module uses sibling SDK until its new contracts are
-published. No GitHub repository has been created. stdin/stdout are connector-v2
+The module pins published SDK `v0.0.0-20261230133754-df96cfdf902a` without a sibling replace.
+The GitHub repository is public. stdin/stdout are connector-v2
 RPC; stderr must never log resources or media contents. Plugin ID and executable
 are `dfmpd-metadata-file`. Initialization settings are currently `{}`.
 
