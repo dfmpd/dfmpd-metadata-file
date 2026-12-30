@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+
 # dfmpd-metadata-file
 
 Independent Metadata inspector for original FLAC bytes. It has no mpv, Navidrome
